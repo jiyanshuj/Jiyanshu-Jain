@@ -616,7 +616,7 @@ For questions or feedback:
 - **GitHub**: [jiyanshuj](https://github.com/jiyanshuj)
 - **LinkedIn**: [jiyanshu-jain](https://www.linkedin.com/in/jiyanshu-jain/)
 - **Email**: jiyanshujain321@gmail.com
-- **Resume**: [Download Resume](https://drive.google.com/file/d/17e5tSxGjZknRC9rvhHazbPtDpYg-apsQ/view?usp=sharing)
+- **Resume**: [Download Resume](https://jiyanshuj.github.io/resume/Resume.pdf)
 
 ---
 
