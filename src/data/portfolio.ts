@@ -35,8 +35,8 @@ export const contact = {
   email: 'jiyanshujain321@gmail.com',
   github: 'https://github.com/jiyanshuj',
   linkedin: 'https://www.linkedin.com/in/jiyanshu-jain/',
-  resume: 'https://drive.google.com/file/d/1ctvuIWKStE55AY5SCBZfmd-CbsGLZ0Xh/view?usp=sharing',
-  resumeDownload: 'https://drive.google.com/uc?export=download&id=1ctvuIWKStE55AY5SCBZfmd-CbsGLZ0Xh',
+  resume: 'https://jiyanshuj.github.io/resume/Resume.pdf',
+  resumeDownload: 'https://jiyanshuj.github.io/resume/Resume.pdf',
 };
 
 /*
